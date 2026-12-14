@@ -171,13 +171,15 @@ a {
 
 .portrait {
   position:absolute;
-  inset:20px 0 0 38px;
+  top:7px;
+  left:30px;
   width:345px;
   height:460px;
   object-fit:cover;
   object-position:center 30%;
   filter:saturate(.82);
-  z-index:1
+  z-index:1;
+  display:block
 }
 
 .portrait-ring {
@@ -801,12 +803,13 @@ a {
     margin:36px auto 10px
   }
 
-  .portrait {
+.portrait {
     left:20px;
-    top:13px;
+    top:7px;
     width:calc(100% - 40px);
     height:310px;
-    object-position:center 28%
+    object-position:center 28%;
+    display:block
   }
 
   .portrait-ring {
@@ -961,3 +964,4 @@ a {
   }
 
 }
+
