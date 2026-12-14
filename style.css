@@ -183,10 +183,10 @@ a {
 }
 
 .portrait-ring {
-  position:absolute;
-  inset:0 0 40px 0;
-  border:1px solid #b8c3b1;
-  border-radius:48% 48% 0 0
+  position: absolute;
+  inset: 0 0 40px 0;
+  border: 1px solid #b8c3b1;
+  border-radius: 0;
 }
 
 .portrait-caption {
