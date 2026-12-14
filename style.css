@@ -170,16 +170,16 @@ a {
 }
 
 .portrait {
-  position:absolute;
-  top:7px;
-  left:30px;
-  width:345px;
-  height:460px;
-  object-fit:cover;
-  object-position:center 30%;
-  filter:saturate(.82);
-  z-index:1;
-  display:block
+  position: absolute;
+  top: 7px;
+  left: 30px;
+  width: 345px;
+  height: 460px;
+  object-fit: cover;
+  object-position: center 30%;
+  filter: saturate(.82);
+  z-index: 1;
+  display: block;
 }
 
 .portrait-ring {
